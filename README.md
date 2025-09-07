@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Bryan Ma
 
-I'm a Data Science and Economics major at Northeastern University. 
+I'm a Data Science and Economics major at Northeastern University whose main interest is the usage of large-scale data models to improve everyday life. 
 <!--
 **bryanma24/bryanma24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
